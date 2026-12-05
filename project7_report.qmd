@@ -1,6 +1,6 @@
 ---
 title: "Monte Carlo comparison of sampling designs"
-subtitle: "STAT 410 · Project 7"
+subtitle: "STAT 410 · Project 7 | **[GitHub repository](https://github.com/adamn03/Stat-410-project)**"
 author: "Adam Noakes"
 date: today
 format:
@@ -19,8 +19,6 @@ source("project7_simulation.R")
 ```
 
 # Purpose
-
-The R simulation script, PowerPoint slides, and Quarto report source are available in the [STAT 410 Project 7 GitHub repository](https://github.com/adamn03/Stat-410-project).
 
 I compare four ways to sample from a fixed, synthetic population: simple random sampling without replacement (SRSWOR), simple random sampling with replacement (SRSWR), stratified sampling, and cluster sampling. For stratified sampling, I try both proportional and Neyman allocation, so the results table has five rows. My goal is to estimate the average value of the whole population. I create the population once, then repeat each sampling method many times.
 
